@@ -25,7 +25,7 @@ import sys
 import urllib.request
 from pathlib import Path
 
-sys.path.insert(0, r"S:\Desktop\Projects\TroveAPI")
+sys.path.insert(0, r"S:\Desktop\Projects\TroveUI\troveapi")
 from app.trove.codexes.binfab import extract_localization_map  # noqa: E402
 
 HERE = Path(__file__).parent
