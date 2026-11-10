@@ -111,5 +111,5 @@ If you find something Iggy does that is not written down here, a pull request ag
 
 ## Licence
 
-[MIT-0](LICENSE). MIT with the attribution clause removed, so there is nothing to
-carry into your own build.
+[MIT](LICENSE). Keep the copyright and licence notice with any copy or substantial
+portion you use.
