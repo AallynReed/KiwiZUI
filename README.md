@@ -1,5 +1,7 @@
 # KiwiZUI
 
+[![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?logo=discord&logoColor=white)](https://discord.gg/HWVaRQmrvz)
+
 A shared ActionScript 3 library for Trove UI mods, and the documentation for how
 Trove's Flash UI actually works.
 
