@@ -1,6 +1,10 @@
+<p align="center"><img src="docs/icon.png" width="128" alt="KiwiZUI icon"></p>
+
 # KiwiZUI
 
 [![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?logo=discord&logoColor=white)](https://discord.gg/HWVaRQmrvz)
+[![License](https://img.shields.io/github/license/AallynReed/KiwiZUI)](LICENSE)
+[![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-e8702a)](https://foxhearth.com/projects/kiwizui)
 
 A shared ActionScript 3 library for Trove UI mods, and the documentation for how
 Trove's Flash UI actually works.
