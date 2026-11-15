@@ -1,10 +1,26 @@
-<p align="center"><img src="docs/icon.png" width="128" alt="KiwiZUI icon"></p>
+<div align="center">
+
+<img src="docs/icon.png" width="128" alt="KiwiZUI icon">
 
 # KiwiZUI
 
-[![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?logo=discord&logoColor=white)](https://discord.gg/HWVaRQmrvz)
-[![License](https://img.shields.io/github/license/AallynReed/KiwiZUI)](LICENSE)
-[![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-e8702a)](https://foxhearth.com/projects/kiwizui)
+<!-- Project status -->
+![GitHub Repo stars](https://img.shields.io/github/stars/AallynReed/KiwiZUI?style=for-the-badge&color=gold&cacheSeconds=21600)
+![GitHub last commit](https://img.shields.io/github/last-commit/AallynReed/KiwiZUI?style=for-the-badge&color=green&cacheSeconds=21600)
+![GitHub issues](https://img.shields.io/github/issues/AallynReed/KiwiZUI?style=for-the-badge&cacheSeconds=21600)
+
+<!-- Platforms -->
+![Trove](https://img.shields.io/badge/Trove-UI_mods-F4B042?style=for-the-badge)
+
+<!-- Tech stack -->
+![ActionScript](https://img.shields.io/badge/ActionScript_3-C41E3A?style=for-the-badge)
+
+<!-- Project meta -->
+![License](https://img.shields.io/badge/License-MIT-8A2BE2?style=for-the-badge)
+[![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HWVaRQmrvz)
+[![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-E8702A?style=for-the-badge)](https://foxhearth.com/projects/kiwizui)
+
+</div>
 
 A shared ActionScript 3 library for Trove UI mods, and the documentation for how
 Trove's Flash UI actually works.
