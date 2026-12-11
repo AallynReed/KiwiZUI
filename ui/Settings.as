@@ -85,9 +85,11 @@ package ui
 
       private var here:Point = new Point();
 
-      public function Settings(span:int, high:int, options:Array, wide:int = W)
+      public function Settings(span:int, high:int, options:Array, wide:int = W,
+                               bare:Boolean = false)
       {
          super();
+         this.bare = bare;
          this.span = span;
          this.high = high;
          this.wide = wide;

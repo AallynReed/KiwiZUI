@@ -293,7 +293,7 @@ package ui
       private function tick() : void
       {
          this.mine = true;
-         dispatchEvent(new MouseEvent(MouseEvent.CLICK));
+         dispatchEvent(new MouseEvent(MouseEvent.CLICK,false));
          this.mine = false;
       }
 
