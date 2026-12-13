@@ -42,6 +42,7 @@ Everything here is used in production by the Zakros UI mods. Take any of it.
 | `Config.as` | Reading, seeding and writing `ModCfgs\<Mod Title>.cfg`. |
 | `Hub.as` | Declaring your mod's settings so another screen can offer them. |
 | `Api.as` | Answering instructions from other mods, on the same channel. |
+| `Stash.as` | A set of names the player has hidden, read from and written to one config value. |
 | `Legacy.as` | Reading declarations written for Criteox's Mod Setting Manager. |
 | `InsigniaArt.as` | The name a graft binds Trove's club insignia to, for `ui/Sigil`. |
 | `GemReader.as` | Gem tier, level, quality and boost maths. |
