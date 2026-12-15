@@ -182,7 +182,7 @@ package
          while(this.seedAt < keys.length && written < BATCH)
          {
             key = String(keys[this.seedAt]);
-            if(!this.saw(key))
+            if(!this.saw(key) && this.mine[key.toLowerCase()] == null)
             {
                this.save(key,String(defaultFor(key)));
                written++;
