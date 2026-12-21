@@ -7,6 +7,7 @@ package ui
    import flash.external.ExternalInterface;
    import flash.geom.Rectangle;
    import flash.utils.Dictionary;
+   import flash.utils.getTimer;
 
    public class ObjectPreview extends Sprite
    {
@@ -29,13 +30,17 @@ package ui
 
       public var loadedCallback:Function = null;
 
+      public var interruptedIcon:String;
+
+      public var iconRetryAt:int;
+
       public function ObjectPreview(w:int = -1, h:int = -1)
       {
          super();
          addChild(this.image);
          this._imageWidth = w;
          this._imageHeight = h;
-         this.addEventListener(Event.REMOVED_FROM_STAGE,this.onRemovedFromStage,false,0,true);
+         this.addEventListener(Event.REMOVED_FROM_STAGE,this.onRemovedFromStage);
          arm();
       }
 
@@ -103,6 +108,10 @@ package ui
          {
             return;
          }
+         if(this.interruptedIcon != null)
+         {
+            this.forgetReturn();
+         }
          this._textureName = name;
          if(!name || name.length == 0)
          {
@@ -145,6 +154,18 @@ package ui
 
       private function onRemovedFromStage(e:Event) : void
       {
+         if(this.interruptedIcon != null)
+         {
+            this.forgetReturn();
+         }
+         if(this.filed != null)
+         {
+            if(this.filed != "")
+            {
+               this.interruptedIcon = this.filed;
+               this.addEventListener(Event.ADDED_TO_STAGE,this.resumePreview);
+            }
+         }
          this.removeListener();
       }
 
@@ -220,6 +241,52 @@ package ui
          if(IggyFunctions.inIggy)
          {
             ExternalInterface.call("UIComponent.CheckTextureExists",this._textureName);
+         }
+      }
+
+      public function forgetReturn() : void
+      {
+         this.removeEventListener(Event.ADDED_TO_STAGE,this.resumePreview);
+         this.removeEventListener(Event.ENTER_FRAME,this.checkReturn);
+         this.interruptedIcon = null;
+         this.iconRetryAt = 0;
+      }
+
+      public function resumePreview(e:Event) : void
+      {
+         var waiting:Array = null;
+         this.removeEventListener(Event.ADDED_TO_STAGE,this.resumePreview);
+         if(this.interruptedIcon == null || this.interruptedIcon != this._textureName || this.filed != null)
+         {
+            this.forgetReturn();
+            return;
+         }
+         this.filed = this._textureName;
+         waiting = WAITING[this.filed] as Array;
+         if(waiting == null)
+         {
+            waiting = [];
+            WAITING[this.filed] = waiting;
+         }
+         if(waiting.indexOf(this) < 0)
+         {
+            waiting.push(this);
+         }
+         this.iconRetryAt = getTimer() + 250;
+         this.addEventListener(Event.ENTER_FRAME,this.checkReturn);
+      }
+
+      public function checkReturn(e:Event) : void
+      {
+         if(this.interruptedIcon == null || this.filed != this.interruptedIcon || this._textureName != this.interruptedIcon)
+         {
+            this.forgetReturn();
+            return;
+         }
+         if(getTimer() >= this.iconRetryAt)
+         {
+            this.forgetReturn();
+            this.addListener();
          }
       }
    }

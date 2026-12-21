@@ -52,6 +52,10 @@ package ui
 
       private var latched:Boolean = false;
 
+      public var safeWidth:int;
+
+      public var capShift:int;
+
       public function Chip(w:int, h:int, size:int, text:String, tone:int = QUIET)
       {
          super();
@@ -127,6 +131,10 @@ package ui
 
       private function place() : void
       {
+         if(this.safeWidth > 0)
+         {
+            this.caption.scaleX = 1;
+         }
          var word:Number = 0;
          var tail:Number = 0;
          var left:Number = 0;
@@ -139,6 +147,14 @@ package ui
          renderer.hug(this.count,left + word + GAP);
          renderer.centre(this.caption,0,this.h);
          renderer.centre(this.count,0,this.h);
+         if(this.safeWidth > 0)
+         {
+            this.caption.scaleX = Math.min(1,(this.safeWidth - tail) / Math.max(1,word));
+            word *= this.caption.scaleX;
+            left = (this.w - word - tail) / 2 + this.capShift - 2;
+            this.caption.x = left;
+            this.count.x = left + word + GAP;
+         }
       }
 
       public function paint() : void

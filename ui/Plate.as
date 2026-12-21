@@ -69,6 +69,8 @@ package ui
 
       private var mine:Boolean = false;
 
+      public var tipWhenLocked:Boolean;
+
       public function Plate(w:int, h:int, size:int)
       {
          super();
@@ -218,7 +220,7 @@ package ui
          {
             return;
          }
-         if(!this.hot || !this.live)
+         if(!this.hot || !this.live && !this.tipWhenLocked)
          {
             Tip.hide();
             return;

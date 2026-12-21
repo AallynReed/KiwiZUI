@@ -176,5 +176,14 @@ package ui
             i++;
          }
       }
+
+      public function alignPoints(param1:Number) : void
+      {
+         if(param1 > this.wide)
+         {
+            this.gaps[1] = param1 - this.wide + 6;
+            this.place();
+         }
+      }
    }
 }
