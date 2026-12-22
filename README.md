@@ -16,7 +16,7 @@
 ![ActionScript](https://img.shields.io/badge/ActionScript_3-C41E3A?style=for-the-badge)
 
 <!-- Project meta -->
-![License](https://img.shields.io/badge/License-MIT-8A2BE2?style=for-the-badge)
+![License](https://img.shields.io/badge/License-BSD--2--Clause-8A2BE2?style=for-the-badge)
 [![Discord](https://img.shields.io/badge/Discord-Foxhearth-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HWVaRQmrvz)
 [![foxhearth.com](https://img.shields.io/badge/foxhearth.com-project_page-E8702A?style=for-the-badge)](https://foxhearth.com/projects/kiwizui)
 
@@ -126,13 +126,13 @@ than a few hundred.
 
 ## Contributing
 
-Take it, change it, ship it. No credit needed and none wanted — the point of writing it
-down was to stop the next person losing six restarts to the same bug.
+Take it, change it, ship it, and keep the credit. The point of writing it down was to stop
+the next person losing six restarts to the same bug.
 
 If you find something Iggy does that is not written down here, a pull request against
 `docs/` is worth more than anything else you could send back.
 
 ## Licence
 
-[MIT](LICENSE). Keep the copyright and licence notice with any copy or substantial
-portion you use.
+[BSD-2-Clause](LICENSE). Keep the copyright and licence notice in any source you share, and
+include it in the documentation or other files that come with a compiled mod.
